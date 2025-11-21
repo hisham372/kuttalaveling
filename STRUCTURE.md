@@ -1,0 +1,29 @@
+# LockIn X - Folder Structure
+
+- app/                  # Next.js 14 app directory
+  - api/                # API routes (AI, DB, etc.)
+  - (auth)/             # Clerk authentication routes
+  - (dashboard)/        # Main user dashboard
+  - (ai)/               # AI-powered features
+  - (profile)/          # User profile management
+  - (settings)/         # App/user settings
+  - layout.tsx          # Root layout
+  - globals.css         # Global styles (Tailwind)
+- components/           # Reusable UI components
+  - ui/                 # Cyberpunk styled UI primitives
+  - animations/         # Animation helpers/components
+- lib/                  # Utility functions, API clients
+  - db.ts               # Neon Postgres client setup
+  - openrouter.ts       # OpenRouter API client
+  - clerk.ts            # Clerk helpers
+- prisma/               # Prisma schema for Neon Postgres
+  - schema.prisma
+- public/               # Static assets
+- styles/               # Tailwind & custom CSS
+  - cyberpunk.css       # Cyberpunk theme overrides
+- .env                  # Environment variables
+- tailwind.config.js    # TailwindCSS config
+- postcss.config.js     # PostCSS config
+- next.config.js        # Next.js config
+- package.json          # Dependencies
+- README.md             # Project documentation
